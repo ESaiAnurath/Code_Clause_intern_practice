@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <style>
+        body {
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center; /* Centers horizontally */
+            padding-top: 50px; /* Creates space from the top */
+            margin: 0;
+        }
+        .contact {
+            background-color: rgb(250, 224, 177); /* Light beige background */
+            padding: 30px;
+            border: 4px solid black; /* Grey outer border */
+            width: 350px;
+            height: auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Shadow for slight elevation */
+        }
+        .heading {
+            color: white;
+            background-color: rgb(182, 83, 70); /* Red background for heading */
+            padding: 15px;
+            margin: -30px -30px 30px -30px;
+            text-align: center;
+            font-size: 24px;
+            font-family: 'Arial', sans-serif;
+            border-bottom: 3px solid black; /* Add grey bottom border under heading */
+        }
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid #ccc; /* Thicker border */
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+            font-size: 16px;
+        }
+        .contact input[type="submit"] {
+            background-color: rgb(255, 204, 0); /* Yellow button background */
+            border: 2px solid black; /* Button border */
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        .contact input[type="submit"]:hover {
+            background-color: #e6b800; /* Slightly darker yellow on hover */
+        }
+    </style>
+</head>
+<body>
+    <form class="contact">
+        <h1 class="heading">Contact Us!</h1>
+        <input type="text" name="Name" placeholder="Name....." required><br>
+        <input type="email" name="Email" placeholder="Email....." required><br>
+        <input type="text" name="Subject" placeholder="Subject....." required><br>
+        <textarea name="message" rows="4" placeholder="Message......." required></textarea><br>
+        <input type="submit" value="SEND MESSAGE">   
+    </form>
+</body>
+</html>
+
+

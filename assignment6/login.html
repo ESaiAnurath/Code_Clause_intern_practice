@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIH - Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .logo-container {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .logo-container img {
+            height: 100px;
+            width: 100px;
+            margin: 10px;
+        }
+
+        .menubar {
+            margin-top: 10px;
+            background-color: rgb(35, 30, 30);
+            width: 100%;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .menubar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .menubar a:hover {
+            text-decoration: underline;
+        }
+
+        .login-container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .input-field {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .input-field label {
+            font-size: 14px;
+            margin-bottom: 5px;
+            display: block;
+            color: #333;
+        }
+
+        .input-field input {
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .login-btn:hover {
+            background-color: #bdc3c6;
+        }
+
+        .forgot-password {
+            margin-top: 15px;
+        }
+
+        .forgot-password a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .forgot-password a:hover {
+            text-decoration: underline;
+        }
+
+        #successMessage {
+            margin-top: 15px;
+            color: green;
+            font-size: 14px;
+            display: none;
+        }
+
+        /* Password validation error message */
+        #passwordError {
+            color: red;
+            font-size: 14px;
+            display: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <img src="education.png" alt="Education Logo">
+        <img src="SIH.png" alt="SIH Logo" width="100px" height="100px">
+    </div>
+
+    <div class="menubar">
+        <a href="assignment6.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="description.html">Description</a>
+        <a href="logout.html">Logout</a>
+    </div>
+
+    <div class="login-container">
+        <h2>Login</h2>
+        
+        <form onsubmit="return validatePassword(event)">
+            <div class="input-field">
+                <label for="email">Gmail</label>
+                <input type="email" id="email" name="email" placeholder="Enter your Gmail" required>
+            </div>
+
+            <div class="input-field">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your Password" required>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+
+        <div id="successMessage">Thank you, you have logged in successfully!</div>
+        <div id="passwordError">Password must be 8-12 characters long, contain at least one uppercase letter, one lowercase letter, and one special character.</div>
+
+        <div class="forgot-password">
+            <a href="reset-password.html">Forgot Password?</a>
+        </div>
+    </div>
+
+    <script>
+        function validatePassword(event) {
+            event.preventDefault();
+            const password = document.getElementById('password').value;
+            const successMessage = document.getElementById('successMessage');
+            const passwordError = document.getElementById('passwordError');
+
+            // Regular expression to match password rules
+            const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,12}$/;
+
+            if (passwordRegex.test(password)) {
+                successMessage.style.display = 'block';
+                passwordError.style.display = 'none';
+            } else {
+                successMessage.style.display = 'none';
+                passwordError.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            font-size: 40px;
+            background-color: orange;
+            color: rgb(227, 221, 221);
+            text-align: center;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        form {
+            background-color: rgb(240, 240, 240);
+            padding: 30px;
+            border-radius: 15px;
+            width: 450px;
+            margin: 0 auto;
+            color: black;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #08032a;
+            background-color: rgb(216, 213, 222);
+        }
+        input[type="radio"] {
+            margin-right: 5px;
+        }
+        .dob-container {
+            display: flex;
+            justify-content: space-between;
+        }
+        .dob-container select {
+            width: 32%;
+        }
+        .checkbox {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+        }
+        .checkbox input {
+            margin-right: 10px;
+        }
+        .button-group {
+            display: flex;
+            justify-content: flex-end;
+        }
+        button {
+            padding: 10px;
+            width: 100px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-left: 10px;
+        }
+        .submit {
+            background-color: green;
+            color: white;
+        }
+        .cancel {
+            background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <form style="background-color: #08032a;">
+        <h1>Sign Up</h1>
+        <label for="firstName" style="color: white;"><b>First Name</b> <input type="text" id="firstName" placeholder="Enter First Name"></label>
+      
+        
+        <label for="lastName" style="color: white;"><b>Last Name</b></label>
+        <input type="text" id="lastName" placeholder="Enter Last Name">
+
+        <label for="dob" style="color: white;"><b>Date of Birth</b></label>
+        <div class="dob-container">
+            <select name="date" id="dob">
+                <option>Date</option>
+                <option value="01">01</option>
+                <option value="02">02</option>
+                <option value="03">03</option>
+                <option value="04">04</option>
+                <option value="05">05</option>
+                <option value="06">06</option>
+                <option value="07">07</option>
+                <option value="08">08</option>
+                <option value="09">09</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+                <option value="24">24</option>
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+                <option value="28">28</option>
+                <option value="29">29</option>
+                <option value="30">30</option>
+                <option value="31">31</option>
+            </select>
+
+            <select name="month">
+                <option style="color: white;">Month</option>
+                <option value="January">January</option>
+                <option value="February">February</option>
+                <option value="March">March</option>
+                <option value="April">April</option>
+                <option value="May">May</option>
+                <option value="June">June</option>
+                <option value="July">July</option>
+                <option value="August">August</option>
+                <option value="September">September</option>
+                <option value="October">October</option>
+                <option value="November">November</option>
+                <option value="December">December</option>
+            </select>
+
+            <select name="year">
+                <option style="color: white;">Year</option>
+                <option value="2001">2001</option>
+                <option value="2002">2002</option>
+                <option value="2003">2003</option>
+                <option value="2004">2004</option>
+                <option value="2005">2005</option>
+            </select>
+        </div>
+
+        <label for="gender" style="color: white;"><b>Gender</b></label>
+        <div style="color: white;">
+        <input type="radio" id="male" name="gender" value="male" > Male
+        <input type="radio" id="female" name="gender" value="female" > Female
+        <input type="radio" id="others" name="gender" value="others" > Others
+</div>
+        <label for="country" style="color: white;"><b>Country</b></label>
+        <select name="country" id="country">
+            <option style="color: white;">Country</option>
+            <option value="India" >India</option>
+            <option value="Australia">Australia</option>
+            <option value="Canada">Canada</option>
+            <option value="France">France</option>
+            <option value="Spain">Spain</option>
+        </select>
+
+        <label for="email" style="color: white;"><b>E-mail</b></label>
+        <input type="email" id="email" placeholder="Enter E-mail">
+
+        <label for="phone" style="color: white;"><b>Phone</b></label>
+        <input type="tel" id="phone" placeholder="Enter Phone">
+
+        <label for="password" style="color: white;"><b>Password</b></label>
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <label for="confirmpassword" style="color: white;"><b>Confirm Password</b></label>
+        <input type="password" id="confirmpassword" placeholder="Confirm Password">
+
+        <div class="checkbox">
+            <input type="checkbox" id="terms">
+            <label for="terms" style="color: white;"><b>I Agree to the Terms of use</b></label>
+        </div>
+
+        <div class="button-group" style="background-color: orange;">
+            <button type="submit" class="submit"><b>Submit</b></button>
+            <button type="button" class="cancel"><b>Cancel</b></button>
+        </div>
+    </form>
+</body>
+</html>

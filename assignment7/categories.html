@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Categories - AromaVie</title>
+    <style>
+        /* General Reset and Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header Section */
+        header {
+            background-color: #b687b3;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .logo img {
+            width: 80px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            color: #4a2c2a;
+        }
+
+        .logo p {
+            font-style: italic;
+            color: #8a4b4a;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #4a2c2a;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #d9b59e;
+        }
+
+        /* Category Section */
+        #categories {
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        #categories h2 {
+            font-size: 2.5rem;
+            color: #4a2c2a;
+            margin-bottom: 30px;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .category-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .category-card h3 {
+            font-size: 1.8rem;
+            color: #4a2c2a;
+            margin-bottom: 15px;
+        }
+
+        .category-card p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #d9b59e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #c89b85;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #4a2c2a;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="ass7logo.png" alt="AromaVie Logo" class="logo-img">
+            <h1>AromaLife</h1>
+            <p>Breathe Life into Every Moment</p>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="categories">
+        <h2>Explore by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <h3>Men's Perfumes</h3>
+                <p>Discover our range of premium men's fragrances.</p>
+                <a href="mens.html" class="btn">View Men's Perfumes</a>
+            </div>
+
+            <div class="category-card">
+                <h3>Women's Perfumes</h3>
+                <p>Elegant and timeless fragrances for women.</p>
+                <a href="women.html" class="btn">View Women's Perfumes</a>
+            </div>
+
+            <div class="category-card">
+                <h3>Everyday Perfumes</h3>
+                <p>Perfect scents for your daily routine.</p>
+                <a href="everyday.html" class="btn">View Everyday Perfumes</a>
+            </div>
+
+            <div class="category-card">
+                <h3>Body Mists</h3>
+                <p>Light and refreshing body mists for any occasion.</p>
+                <a href="bodymists.html" class="btn">View Body Mists</a>
+            </div>
+
+            <div class="category-card">
+                <h3>Minis</h3>
+                <p>Take your favorite fragrance on the go with our mini collection.</p>
+                <a href="minis.html" class="btn">View Minis</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 51560 AromaLife | Breathe Life into Every Moment</p>
+    </footer>
+</body>
+</html>

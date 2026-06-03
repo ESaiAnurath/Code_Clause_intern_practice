@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .cart-container {
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+            background: #fff;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .cart-item img {
+            width: 100px;
+            height: auto;
+            margin-right: 15px;
+        }
+
+        .cart-item h3 {
+            font-size: 18px;
+            flex-grow: 1;
+        }
+
+        .cart-item p {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin: 0 10px;
+        }
+
+        .delete-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #f44336;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        .delete-btn:hover {
+            color: #d32f2f;
+        }
+
+        .total-price {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cart-container">
+        <h1>Your Cart</h1>
+        <div id="cart-items"></div>
+        <div class="total-price" id="total-price">Total Price: ₹0</div>
+    </div>
+
+    <script>
+        // Retrieve cart items from localStorage
+        let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+
+        // Get the cart items container
+        const cartContainer = document.getElementById("cart-items");
+        const totalPriceDisplay = document.getElementById("total-price");
+
+        // Function to render cart items
+        function renderCartItems() {
+            cartContainer.innerHTML = ''; // Clear existing items
+            let totalPrice = 0; // Reset total price
+
+            cartItems.forEach((item, index) => {
+                const cartItem = document.createElement("div");
+                cartItem.className = "cart-item";
+
+                cartItem.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}">
+                    <h3>${item.name}</h3>
+                    <p>₹${item.price}</p>
+                    <button class="delete-btn" onclick="removeFromCart(${index})">🗑️</button>
+                `;
+
+                cartContainer.appendChild(cartItem);
+                totalPrice += item.price; // Add to total price
+            });
+
+            // Update total price display
+            totalPriceDisplay.innerText = "Total Price: ₹" + totalPrice;
+        }
+
+        // Function to remove item from cart
+        function removeFromCart(index) {
+            // Remove item from array
+            cartItems.splice(index, 1);
+            // Save updated cart to localStorage
+            localStorage.setItem("cartItems", JSON.stringify(cartItems));
+            // Re-render the cart items
+            renderCartItems();
+        }
+
+        // Initial render
+        renderCartItems();
+    </script>
+</body>
+</html>

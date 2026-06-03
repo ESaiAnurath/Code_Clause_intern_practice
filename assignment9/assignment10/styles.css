@@ -1,0 +1,167 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #003366;
+    color: white;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #f4a261;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  /* Hero Section */
+  .hero {
+    text-align: center;
+    background-color: #f4a261;
+    padding: 50px 20px;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    animation: slideInDown 1.5s ease-in-out;
+  }
+  
+  .cta {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .cta:hover {
+    background-color: #0055a5;
+    transform: scale(1.1);
+  }
+  
+  /* Movies Section */
+  .movies-section {
+    padding: 20px;
+    background-color: #f9f9f9;
+  }
+  
+  .movie {
+    margin-bottom: 30px;
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  .movie img {
+    max-width: 100px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    width: 400px; /* Increase width */
+   height: auto; /* Maintain aspect ratio */
+      
+  }
+  
+  .rating-buttons button {
+    margin: 5px;
+    padding: 10px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .rating-buttons button:hover {
+    background-color: #0055a5;
+    transform: scale(1.1);
+  }
+  
+  #movies p {
+    color: green;
+    font-weight: bold;
+    opacity: 0;
+    animation: showMessage 0.8s ease-in-out forwards;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #003366;
+    color: white;
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideInDown {
+    from {
+      transform: translateY(-100px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes showMessage {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  /* Movie Title Styling */
+.movie h3 {
+    font-family: 'Cinzel', serif; /* Use a stylish, cinematic font */
+    font-size: 1.8rem;
+    color: #003366;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px; /* Add some spacing between letters */
+    margin-bottom: 10px;
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+  
+  .movie h3:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+    color: #0055a5; /* Add a hover color effect */
+  }
+  
+  

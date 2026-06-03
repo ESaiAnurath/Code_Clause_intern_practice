@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Ratings</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #2c9c9e;
+      padding: 10px 20px;
+      color: white;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+    }
+
+    .nav-links li {
+      margin: 0 10px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #f4a261;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .cta {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .cta:hover {
+      background-color: #218838;
+    }
+
+    /* Movies Section */
+    .movies-section {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .movie {
+      margin: 20px auto;
+      max-width: 800px;
+    }
+
+    .movie img {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .movie h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 24px;
+      color: #333;
+      margin: 10px 0;
+    }
+
+    /* Rating buttons */
+    .rating-buttons button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      font-size: 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .rating-buttons button:hover {
+      background-color: #0056b3;
+      transform: scale(1.1);
+    }
+
+    .movie p {
+      margin-top: 15px;
+      color: #28a745;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 20px;
+    }
+    .logo{
+        border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"><img src="logo.jpg" alt="logo" width="80px" height="80px" ></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Rate Your Favourite Movies!</h1>
+    <button class="cta" href="#movies">Get Started</button>
+  </section>
+
+  <!-- Movies Section -->
+  <section id="movies" class="movies-section">
+    <h2>Rate Your Movies</h2>
+
+    <!-- Movie 1 -->
+    <div class="movie">
+        <h3>Movie 1: SALAAR</h3>
+      <img src="salaar.png" alt="SALAAR">
+      
+      <div class="rating-buttons">
+        <button onclick="rateMovie('SALAAR', 'Bad')">Bad</button>
+        <button onclick="rateMovie('SALAAR', 'Average')">Average</button>
+        <button onclick="rateMovie('SALAAR', 'Good')">Good</button>
+        <button onclick="rateMovie('SALAAR', 'Excellent')">Excellent</button>
+        <button onclick="rateMovie('SALAAR', 'Outstanding')">Outstanding</button>
+      </div>
+      <p id="SALAAR-rating"></p>
+    </div>
+
+    <!-- Movie 2 -->
+    ######################################################################################
+    <div class="movie">
+        <h3>Movie 2: KALKI 2898AD</h3>
+      <img src="kaliki.png" alt="KALKI 2898AD">
+     
+      <div class="rating-buttons">
+        <button onclick="rateMovie('KALKI-2898AD', 'Bad')">Bad</button>
+        <button onclick="rateMovie('KALKI-2898AD', 'Average')">Average</button>
+        <button onclick="rateMovie('KALKI-2898AD', 'Good')">Good</button>
+        <button onclick="rateMovie('KALKI-2898AD', 'Excellent')">Excellent</button>
+        <button onclick="rateMovie('KALKI-2898AD', 'Outstanding')">Outstanding</button>
+      </div>
+      <p id="KALKI-2898AD-rating"></p>
+    </div>
+
+    <!-- Movie 3 -->
+    ######################################################################################
+    <div class="movie">
+        <h3>Movie 3: DEVERA</h3>
+      <img src="devera.png" alt="DEVERA">
+     
+      <div class="rating-buttons">
+        <button onclick="rateMovie('DEVERA', 'Bad')">Bad</button>
+        <button onclick="rateMovie('DEVERA', 'Average')">Average</button>
+        <button onclick="rateMovie('DEVERA', 'Good')">Good</button>
+        <button onclick="rateMovie('DEVERA', 'Excellent')">Excellent</button>
+        <button onclick="rateMovie('DEVERA', 'Outstanding')">Outstanding</button>
+      </div>
+      <p id="DEVERA-rating"></p>
+    </div>
+    ######################################################################################
+    <div class="movie">
+        <h3>Movie 4: SAREPODHA SANEVARAM</h3>
+        <img src="ss.png" alt="DEVERA">
+       
+        <div class="rating-buttons">
+          <button onclick="rateMovie('SAREPODA SANEVARAM', 'Bad')">Bad</button>
+          <button onclick="rateMovie('SAREPODA SANEVARAM, 'Average')">Average</button>
+          <button onclick="rateMovie('SAREPODA SANEVARAM', 'Good')">Good</button>
+          <button onclick="rateMovie('SAREPODA SANEVARAM', 'Excellent')">Excellent</button>
+          <button onclick="rateMovie('SAREPODA SANEVARAM', 'Outstanding')">Outstanding</button>
+        </div>
+        <p id="SAREPODA SANEVARAM-rating"></p>
+      </div>
+######################################################################################
+      <div class="movie">
+        <h3>Movie 5: HANU-MAN</h3>
+        <img src="hanuman.jpg" alt="DEVERA">
+       
+        <div class="rating-buttons">
+          <button onclick="rateMovie('HANU-MAN', 'Bad')">Bad</button>
+          <button onclick="rateMovie('HANU-MAN', 'Average')">Average</button>
+          <button onclick="rateMovie('HANU-MAN', 'Good')">Good</button>
+          <button onclick="rateMovie('HANU-MAN', 'Excellent')">Excellent</button>
+          <button onclick="rateMovie('HANU-MAN', 'Outstanding')">Outstanding</button>
+        </div>
+        <p id="HANU-MAN-rating"></p>
+      </div>
+      ######################################################################################
+      <div class="movie">
+        <h3>Movie 6: PUSHPA-THE RULE</h3>
+        <img src="PUSHPA.png" alt="DEVERA">
+       
+        <div class="rating-buttons">
+          <button onclick="rateMovie('PUSHPA-THE RULE', 'Bad')">Bad</button>
+          <button onclick="rateMovie('PUSHPA-THE RULE', 'Average')">Average</button>
+          <button onclick="rateMovie('PUSHPA-THE RULE', 'Good')">Good</button>
+          <button onclick="rateMovie('PUSHPA-THE RULE', 'Excellent')">Excellent</button>
+          <button onclick="rateMovie('PUSHPA-THE RULE', 'Outstanding')">Outstanding</button>
+        </div>
+        <p id="PUSHPA-THE RULE-rating"></p>
+      </div>
+
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact us at contact@example.com</p>
+  </footer>
+
+  <script>
+    // JavaScript to handle movie ratings
+    function rateMovie(movie, rating) {
+      const ratingMessage = document.getElementById(`${movie}-rating`);
+      ratingMessage.textContent = `You have given a "${rating}" rating for ${movie}.`;
+    }
+  </script>
+</body>
+</html>

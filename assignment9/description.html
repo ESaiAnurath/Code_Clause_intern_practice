@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIH</title>
+    <style>
+        /* CSS for Menubar */
+        .menubar {
+            background-color: #333;  /* Dark background for the menu bar */
+            overflow: hidden;  /* Clear floats */
+            text-align: center;  /* Center the items */
+        }
+
+        .menubar a {
+            float: left;  /* Float links to the left */
+            display: inline-block;  /* Make links inline-block elements */
+            color: white;  /* Text color */
+            text-align: center;  /* Center the text */
+            padding: 14px 20px;  /* Padding around the text */
+            text-decoration: none;  /* Remove underline */
+            font-size: 18px;  /* Font size */
+        }
+
+        .menubar a:hover {
+            background-color: #ddd;  /* Lighter background on hover */
+            color: black;  /* Dark text on hover */
+        }
+
+        .menubar a.active {
+            background-color: #4CAF50;  /* Active page color */
+            color: white;
+        }
+
+        /* CSS for login button */
+        .login {
+            float: right;
+            padding: 50px;
+        }
+
+        .login button {
+            background-color: #4CAF50; /* Green background */
+            border: none;
+            color: white; /* White text */
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            border-radius: 5px; /* Rounded corners */
+            cursor: pointer;
+            transition: background-color 0.3s ease; /* Smooth transition on hover */
+        }
+
+        .login button:hover {
+            background-color: #1a2595; /* Darker green on hover */
+        }
+
+        /* CSS for idea box */
+        .idea-box {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        #description {
+            width: 80%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .save-btn {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .save-btn:hover {
+            background-color: #1a2595; /* Darker green on hover */
+        }
+
+        /* Success message */
+        #saveMessage {
+            margin-top: 15px;
+            color: green;
+            font-size: 16px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <img src="education.png" alt="nologo">
+    <img src="SIH.png" alt="nologo" length="350px" width="350px">
+
+    <div class="login">
+        <a href="login.html"><button type="button">Login/Signin</button></a>
+    </div>
+
+    <div class="menubar">
+        <a href="assignment6.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="description.html">Description</a>
+        <a href="logout.html">Logout</a>
+    </div>
+
+    <section class="idea-box">
+        <h2>Describe Your Idea</h2>
+        <textarea id="description" placeholder="Describe your innovative idea here..." rows="10" cols="50"></textarea>
+        <br>
+        <!-- Save button -->
+        <button class="save-btn" onclick="saveIdea()">Save</button>
+        <!-- Success message -->
+        <div id="saveMessage">Your idea has been saved successfully!</div>
+    </section>
+
+    <script>
+        // Event script to save idea
+        function saveIdea() {
+            var description = document.getElementById('description').value;
+            if (description.trim() !== "") {
+                document.getElementById('saveMessage').style.display = 'block'; // Show the success message
+                setTimeout(function () {
+                    document.getElementById('saveMessage').style.display = 'none'; // Hide the message after 3 seconds
+                }, 3000);
+            } else {
+                alert("Please enter an idea before saving.");  // Alert if description is empty
+            }
+        }
+    </script>
+</body>
+</html>

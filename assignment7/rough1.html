@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - AromaVie</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Back Button Styling */
+        .back-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #d9b59e;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background-color: #c89b85;
+        }
+
+        /* Product Card Styling */
+        .product-card {
+            text-align: center;
+            width: 250px;
+            margin: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        /* Hover effect for the image */
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Product Info Styling */
+        .product-info {
+            display: none; /* Initially hidden */
+        }
+
+        /* Show the info below the image on hover */
+        .product-card:hover .product-info {
+            display: block;
+        }
+
+        .product-info h3 {
+            color: #4b2c20;
+            font-size: 18px;
+            margin: 10px 0 5px;
+        }
+
+        .product-info p {
+            color: #5f5f5f;
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .product-info .price {
+            color: #333;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .cart-btn {
+            background-color: #f77a8f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .cart-btn:hover {
+            background-color: #f55a70;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+            <img src="ass7logo.png" alt="AromaVie Logo" class="logo-img">
+            <h1>AromaLife</h1>
+            <p>Breathe Life into Every Moment</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart2.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+    <a href="javascript:history.back()" class="back-btn">Back</a>
+
+    <section id="products" class="product-section">
+        <h2>Our Branded Perfumes collection for men</h2>
+        <div class="product-grid" style="display: flex; flex-wrap: wrap; justify-content: center;">
+
+            <div class="product-card">
+                <img src="perfume1.png" alt="Elegant Essence">
+                <div class="product-info">
+                    <h3>Yves Saint Laurent Y Eau de Parfum Intense (60ml)</h3>
+                    <p>For a long-lasting trail infused with confidence and adrenaline, spray Y Eau de Parfum Intense on your pulse points: neck, neckline and wrist.</p>
+                    <p class="price">₹7700</p>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Yves Saint Laurent Y Eau de Parfum Intense', 'perfume1.png', 7700)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="perfumem4.png" alt="Mystic Rose">
+                <div class="product-info">
+                    <h3>DIOR Sauvage Eau De Parfum (60ml)</h3>
+                    <p>Spray on pulse points: behind the ears and on your wrists.</p>
+                    <p class="price">₹9000</p>
+                </div>
+                <button class="cart-btn" onclick="addToCart('DIOR Sauvage Eau De Parfum', 'perfumem4.png', 9000)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="perfumem5.png" alt="Amber Nights">
+                <div class="product-info">
+                    <h3>Montblanc Explorer Platinum Eau De Parfum (100ml)</h3>
+                    <p>Alcohol Denat. (SD Alcohol 40-b), Parfum (Fragrance), Aqua (Water), Butyl Methoxydibenzoylmethane, Ethylhexyl Methoxycinnamate, Linalool, Coumarin, Citronellol, Limonene, Citral, Geraniol, Bht, CI 19140 (Yellow 5), CI 14700 (Red 4).</p>
+                    <p class="price">₹8490</p>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Montblanc Explorer Platinum Eau De Parfum', 'perfumem5.png', 8490)">Add to Cart</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 51560 AromaLife | Breathe Life into Every Moment</p>
+    </footer>
+
+    <script>
+        function addToCart(productName, productImage, productPrice) {
+            // Get existing cart items from localStorage
+            let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+
+            // Create new product object
+            let product = {
+                name: productName,
+                image: productImage,
+                price: productPrice
+            };
+
+            // Add new product to the cart array
+            cartItems.push(product);
+
+            // Save the updated cart to localStorage
+            localStorage.setItem("cartItems", JSON.stringify(cartItems));
+
+            // Popup alert
+            alert(productName + " has been added to your cart!");
+
+            // Redirect to cart.html (Optional)
+            // window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

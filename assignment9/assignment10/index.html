@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Ratings</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Logo</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Rate Your Favourite Movies!</h1>
+    <button class="cta">Get Started</button>
+  </section>
+
+  <!-- Movies Section -->
+  <section id="movies" class="movies-section">
+    <h2>Rate Your Movies</h2>
+    <div class="movie">
+        <img src="salaar.png" alt="icon" style="width: 2000px; height: 150;">
+
+      <h3>Movie 1: SALAAR</h3>
+      <div class="rating-buttons">
+        <button onclick="rateMovie('The Matrix', 'Bad')">Bad</button>
+        <button onclick="rateMovie('The Matrix', 'Average')">Average</button>
+        <button onclick="rateMovie('The Matrix', 'Good')">Good</button>
+        <button onclick="rateMovie('The Matrix', 'Excellent')">Excellent</button>
+        <button onclick="rateMovie('The Matrix', 'Outstanding')">Outstanding</button>
+      </div>
+      <p id="The-Matrix-rating"></p>
+    </div>
+
+    <div class="movie">
+        <img src="devera.png" alt="icon">
+        <img src="devera_title.png" alt="non">
+      <h3>Movie 2: DEVERA</h3>
+      <div class="rating-buttons">
+        <button onclick="rateMovie('Inception', 'Bad')">Bad</button>
+        <button onclick="rateMovie('Inception', 'Average')">Average</button>
+        <button onclick="rateMovie('Inception', 'Good')">Good</button>
+        <button onclick="rateMovie('Inception', 'Excellent')">Excellent</button>
+        <button onclick="rateMovie('Inception', 'Outstanding')">Outstanding</button>
+      </div>
+      <p id="Inception-rating"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact us at contact@example.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="signup.js"></script>
+</body>
+</html>

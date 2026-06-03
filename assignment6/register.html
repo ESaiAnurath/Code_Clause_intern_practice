@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Smart Idea Hackathon</title>
+    <STYLE>
+         .menubar {
+            background-color: #333;  /* Dark background for the menu bar */
+            overflow: hidden;  /* Clear floats */
+            text-align: center;  /* Center the items */
+        }
+
+        .menubar a {
+          /*  float: left;  /* Float links to the left */
+            display: inline-block;  /* Make links inline-block elements */
+            color: white;  /* Text color */
+            text-align: center;  /* Center the text */
+            padding: 14px 20px;  /* Padding around the text */
+            text-decoration: none;  /* Remove underline */
+            font-size: 18px;  /* Font size */
+        }
+
+        .menubar a:hover {
+            background-color: #ddd;  /* Lighter background on hover */
+            color: black;  /* Dark text on hover */
+        }
+
+        .menubar a.active {
+            background-color: #4CAF50;  /* Active page color */
+            color: white;
+        }
+        .box{
+            width: 100%;
+            height: 100vh;
+            background-color: #f2f2f2;
+            \end{code}
+            
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .form-group {
+            width: 48%;
+            margin-bottom: 20px;
+        }
+
+        .form-group.full-width {
+            width: 100%;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        input[type="text"], input[type="email"], input[type="number"], select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .form-group span {
+            display: block;
+            font-size: 12px;
+            color: red;
+        }
+
+        .checkbox-group, .radio-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        input[type="checkbox"], input[type="radio"] {
+            transform: scale(1.2);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+        .button2{
+            width: 100%;
+            background-color: #45a049;
+            color: white;
+            border: none;
+        }
+
+    </STYLE>
+</head>
+<body>
+    <header>
+        <h1>Register for Smart Idea Hackathon</h1>
+        <nav CLASS="menubar">
+            <a href="assignment6.html">Home</a>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+            <div calss="button2"><a href="assignment6.html">Back</a></div>
+            
+        </nav>
+    </header>
+    <div class="container">
+        <h1> Registration Form</h1>
+        <form>
+            <div class="form-group">
+                <label for="firstname">Enter your Firstname*</label>
+                <input type="text" id="firstname" name="firstname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lastname">Enter your Lastname*</label>
+                <input type="text" id="lastname" name="lastname" required>
+                <span>Fill your name correctly as the above name will be printed on the certificate.</span>
+            </div>
+
+            <div class="form-group">
+                <label for="gender">Gender*</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Enter your Email*</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mobile">Enter your Mobile Number*</label>
+                <input type="text" id="mobile" name="mobile" required>
+            </div>
+
+            <div class="form-group">
+                <label for="designation">Enter your Designation*</label>
+                <input type="text" id="designation" name="designation" required>
+            </div>
+
+            <div class="form-group">
+                <label for="orgType">Organization Type*</label>
+                <select id="orgType" name="orgType" required>
+                    <option value="">Select Organization Type</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Corporate">Corporate</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="organization">Enter your Organization*</label>
+                <input type="text" id="organization" name="organization" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Select the category you are comfortable with*</label>
+                <select id="category" name="category" required>
+                    <option value="">Select Category</option>
+                    <option value="AI/ML">AI/ML</option>
+                    <option value="Blockchain">Blockchain</option>
+                    <!-- Add more categories as necessary -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="industryExp">Enter your Industry Experience (in years)*</label>
+                <input type="number" id="industryExp" name="industryExp" required>
+            </div>
+
+            <div class="form-group">
+                <label for="academicExp">Enter your Academic Experience (in years)*</label>
+                <input type="number" id="academicExp" name="academicExp" required>
+            </div>
+
+            <div class="form-group">
+                <label for="city">Your City*</label>
+                <input type="text" id="city" name="city" required>
+            </div>
+
+            <div class="form-group">
+                <label for="state">Your State*</label>
+                <input type="text" id="state" name="state" required>
+            </div>
+
+            <div class="form-group">
+                <label for="theme1">Select Theme Preference 1*</label>
+                <select id="theme1" name="theme1" required>
+                    <option value="">Select Theme</option>
+                    <option value="AI/ML">AI/ML</option>
+                    <option value="Blockchain">Blockchain</option>
+                    <!-- Add more themes as necessary -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="expTheme1">Experience in Theme Preference 1*</label>
+                <input type="number" id="expTheme1" name="expTheme1" value="0" required>
+            </div>
+
+            <div class="form-group">
+                <label for="theme2">Select Theme Preference 2*</label>
+                <select id="theme2" name="theme2" required>
+                    <option value="">Select Theme</option>
+                    <option value="AI/ML">AI/ML</option>
+                    <option value="Blockchain">Blockchain</option>
+                    <!-- Add more themes as necessary -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="expTheme2">Experience in Theme Preference 2*</label>
+                <input type="number" id="expTheme2" name="expTheme2" value="0" required>
+            </div>
+
+            <div class="form-group">
+                <label for="expertise">Area of Expertise*</label>
+                <select id="expertise" name="expertise" required>
+                    <option value="">Select Expertise</option>
+                    <option value="AI/ML">AI/ML</option>
+                    <option value="Cloud Computing">Cloud Computing</option>
+                    <option value="Big Data Analysis">Big Data Analysis</option>
+                    <!-- Add more areas of expertise -->
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="micPrograms">Have you been an expert in any of the below programs of MIC?*</label>
+                <textarea id="micPrograms" name="micPrograms"></textarea>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="role">Select your preferred Role in SIH 2024*</label>
+                <select id="role" name="role" required>
+                    <option value="">Select Role</option>
+                    <option value="Idea Evaluator">Idea Evaluator</option>
+                    <option value="Mentor (Design)">Mentor (Design)</option>
+                    <!-- Add more roles -->
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="hours">How many hours you can volunteer for SIH 2024 Process?*</label>
+                <select id="hours" name="hours" required>
+                    <option value="">Select Hours</option>
+                    <option value="2-3 Hours">2-3 Hours a week</option>
+                    <option value="3-5 Hours">3-5 Hours a week</option>
+                    <!-- Add more options -->
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="availability">Your availability for SIH 2024 Finale*</label>
+                <select id="availability" name="availability" required>
+                    <option value="">Select Availability</option>
+                    <option value="1 Day for software event">1 Day for software event</option>
+                    <option value="2 Days for software event">2 Days for software event</option>
+                    <!-- Add more availability options -->
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="linkedin">Linkedin Profile</label>
+                <input type="text" id="linkedin" name="linkedin">
+            </div>
+
+            <div class="form-group full-width">
+                <label for="cv">Upload CV* (PDF max 2 MB)</label>
+                <input type="file" id="cv" name="cv" required>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="declaration">Declaration*</label>
+                <textarea id="declaration" name="declaration" required>
+I hereby submit my interest to join the evaluator pool of the Ministry of Education's Innovation Cell.
+I confirm that I will abide by the guidelines of MIC, and will not share or transfer any confidential data.
+                </textarea>
+            </div>
+
+            <div class="form-group full-width">
+                <button type="submit">Submit Registration</button>
+            </div>
+        </form>
+    </div>
+    <a href="assignment6.html">Back to menu</a>
+    <script src="script.js"></script>
+</body>
+</html>
