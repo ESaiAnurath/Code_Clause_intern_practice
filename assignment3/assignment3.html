@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+        td strong {
+            display: block;
+            color: #555;
+        }
+        td {
+            vertical-align: top;
+        }
+        .break {
+            font-weight: bold;
+            font-style: italic;
+            text-align: center;
+            color: #777;
+        }
+        .summary {
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+            color: #333;
+            background-color: bisque;
+            padding: 10px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center;">Workshop Schedule</h2>
+    <table>
+        <tbody>
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+        </tr>
+        <tr>
+            <td>9:00 AM - 10:00 AM</td>
+            <td>
+                <strong>Subject:</strong> Java Programming<br>
+                <strong>Faculty:</strong> Dr. Naresh Kumar<br>
+                <strong>Room:</strong> 1238
+            </td>
+            <td>
+                <strong>Subject:</strong> Data Structures<br>
+                <strong>Faculty:</strong> Dr. Shiva Kumar<br>
+                <strong>Room:</strong> 1239
+            </td>
+            <td>
+                <strong>Subject:</strong> Linux Programming<br>
+                <strong>Faculty:</strong> Dr. Arun Shekar<br>
+                <strong>Room:</strong> 1240
+            </td>
+        </tr>
+        <tr>
+            <td>10:00 AM - 11:00 AM</td>
+            <td>
+                <strong>Subject:</strong> Digital Logic<br>
+                <strong>Faculty:</strong> Dr. Labasa<br>
+                <strong>Room:</strong> 2214
+            </td>
+            <td>
+                <strong>Subject:</strong> Python Programming<br>
+                <strong>Faculty:</strong> Dr. Pramood Kumar<br>
+                <strong>Room:</strong> 32N4
+            </td>
+            <td>
+                <strong>Subject:</strong> Operating System<br>
+                <strong>Faculty:</strong> Dr. Santhosh Kumar<br>
+                <strong>Room:</strong> 2303
+            </td>
+        </tr>
+        <tr>
+            <td>11:00 AM - 12:00 PM</td>
+            <td>
+                <strong>Subject:</strong> DBMS<br>
+                <strong>Faculty:</strong> Mr. Leodas<br>
+                <strong>Room:</strong> 3125
+            </td>
+            <td>
+                <strong>Subject:</strong> Machine Learning<br>
+                <strong>Faculty:</strong> Dr. Srinivas<br>
+                <strong>Room:</strong> 2303
+            </td>
+            <td>
+                <strong>Subject:</strong> Computer Networks<br>
+                <strong>Faculty:</strong> Dr. Ravi Kiran<br>
+                <strong>Room:</strong> 1123
+            </td>
+        </tr>
+        <tr>
+            <td>12:00 PM - 1:00 PM</td>
+            <td class="break" colspan="3">**Lunch Break**</td>
+        </tr>
+        <tr>
+            <td>1:00 PM - 2:00 PM</td>
+            <td>
+                <strong>Subject:</strong> Data Mining<br>
+                <strong>Faculty:</strong> Prof. Raghu<br>
+                <strong>Room:</strong> 1119
+            </td>
+            <td>
+                <strong>Subject:</strong> Applications of Data Mining<br>
+                <strong>Faculty:</strong> Dr. M. Venkatesh<br>
+                <strong>Room:</strong> 1124
+            </td>
+            <td>
+                <strong>Subject:</strong> Statistical Machine Learning<br>
+                <strong>Faculty:</strong> Dr. G. Mahender<br>
+                <strong>Room:</strong> SRIX Hall=1
+            </td>
+        </tr>
+        </tbody>
+    </table>
+    <p class="summary">
+        Summary: Exciting lectures on important subjects of your Computer Science and Engineering branch.
+    </p>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
