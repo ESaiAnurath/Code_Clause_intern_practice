@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Survey</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            padding: 20px;
+        }
+        h1, h2, h3 {
+            color: #444;
+        }
+        p {
+            line-height: 1.6;
+        }
+        label, textarea, input {
+            display: block;
+            margin: 10px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Alumni Survey (2017-18)</h1>
+
+    <h2>ANNEXURE – IIE</h2>
+
+    <h2>DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING</h2>
+
+    <h3>SR Engineering College, Warangal</h3>
+
+    <h3>Vision</h3>
+    <p>Be a leader in promoting Computer Science and Engineering education.</p>
+
+    <h3>Mission</h3>
+    <p>Build Computer Science and Engineering Knowledge in students by implementing novel educational experiences.</p>
+
+    <p>Develop effective instructional infrastructure resources.</p>
+    
+    <p>Promote interdisciplinary learning.</p>
+    
+    <p>Contribute to community development activities.</p>
+
+    <h2>ALUMNI SURVEY</h2>
+    <p>Dear Alumni:</p>
+    <p>We appreciate your assistance in helping us improve our educational program in order to better serve current and future Computer Science and Engineering students. Your opinion regarding engineering education at SREC as well as its usefulness and relevance to your current job activities are very valuable to us. Please take a few moments to complete the following survey.</p>
+
+    <h3>A. General Information:</h3>
+
+    <label for="full-name">Your full name:</label>
+    <input type="text" id="full-name" name="full-name" placeholder="Enter your full name">
+
+    <p>Please give at least one address at which we might best be able to reach you in future:</p>
+
+    <label for="res-address">Residential Address:</label>
+    <textarea id="res-address" name="res-address" rows="4" cols="50" placeholder="Enter your residential address"></textarea>
+
+    <label for="phone-number">Phone Number (Res):</label>
+    <input type="tel" id="phone-number" name="phone-number" placeholder="Enter residential phone number">
+
+    <label for="mobile-number">Mobile Number:</label>
+    <input type="tel" id="mobile-number" name="mobile-number" placeholder="Enter your mobile number">
+
+    <label for="email">Email Id:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email id">
+
+    <label for="grad-year">Year of Graduation:</label>
+    <input type="text" id="grad-year" name="grad-year" placeholder="Enter your graduation year">
+
+    <label for="employer-address">Present Employer Address:</label>
+    <textarea id="employer-address" name="employer-address" rows="4" cols="50" placeholder="Enter your present employer address"></textarea>
+
+    <label for="position">Your Position (Please Describe):</label>
+    <textarea id="position" name="position" rows="4" cols="50" placeholder="Describe your position"></textarea>
+
+    <h3>B. Information on Education Update:</h3>
+
+    <p>Please check all that is applicable:</p>
+
+    <label>
+        <input type="checkbox" name="education" value="M.Tech/M.S."> M.Tech / M.S. Degree
+    </label>
+
+    <label>
+        <input type="checkbox" name="education" value="MBA"> MBA
+    </label>
+
+    <label>
+        <input type="checkbox" name="education" value="Other"> Other
+    </label>
+
+    <label for="specify-other">If Other, Specify:</label>
+    <input type="text" id="specify-other" name="specify-other" placeholder="Specify other education">
+
+    <h3>C. Information for Assessment of Program Educational Objectives (PEO)</h3>
+
+    <p>The following are the educational objectives of the Computer Science and Engineering Program; please indicate how important these educational objectives are to your employment experience since graduation using the following scale:</p>
+    <p><strong>3:</strong> Extremely important <strong>2:</strong> Moderately important <strong>1:</strong> Important</p>
+
+    <table>
+        <tr>
+            <th>Program Educational Objectives (PEO)</th>
+            <th>3</th>
+            <th>2</th>
+            <th>1</th>
+        </tr>
+        <tr>
+            <td>Create innovative Software Products</td>
+            <td><input type="radio" name="peo1" value="3"></td>
+            <td><input type="radio" name="peo1" value="2"></td>
+            <td><input type="radio" name="peo1" value="1"></td>
+        </tr>
+        <tr>
+            <td>Pursue a career in the field of computer science and engineering</td>
+            <td><input type="radio" name="peo2" value="3"></td>
+            <td><input type="radio" name="peo2" value="2"></td>
+            <td><input type="radio" name="peo2" value="1"></td>
+        </tr>
+        <tr>
+            <td>Pursue higher education and/or professional development courses for life-long learning</td>
+            <td><input type="radio" name="peo3" value="3"></td>
+            <td><input type="radio" name="peo3" value="2"></td>
+            <td><input type="radio" name="peo3" value="1"></td>
+        </tr>
+        <tr>
+            <td>Support community-building activities to improve the quality of life</td>
+            <td><input type="radio" name="peo4" value="3"></td>
+            <td><input type="radio" name="peo4" value="2"></td>
+            <td><input type="radio" name="peo4" value="1"></td>
+        </tr>
+    </table>
+
+    <h3>D. Information for Assessment of Educational Program Outcomes (PO)</h3>
+
+    <p>Using the following scale, please tell us how well you think you were prepared at graduation in the following areas:</p>
+    <p><strong>3:</strong> Well prepared <strong>2:</strong> Adequately prepared <strong>1:</strong> Inadequately prepared</p>
+
+    <table>
+        <tr>
+            <th>Outcome</th>
+            <th>3</th>
+            <th>2</th>
+            <th>1</th>
+        </tr>
+        <tr>
+            <td>PO 1: Engineering knowledge</td>
+            <td><input type="radio" name="po1" value="3"></td>
+            <td><input type="radio" name="po1" value="2"></td>
+            <td><input type="radio" name="po1" value="1"></td>
+        </tr>
+        <tr>
+            <td>PO 2: Problem analysis</td>
+            <td><input type="radio" name="po2" value="3"></td>
+            <td><input type="radio" name="po2" value="2"></td>
+            <td><input type="radio" name="po2" value="1"></td>
+        </tr>
+        <tr>
+            <td>PO 3: Design/Development of Solutions</td>
+            <td><input type="radio" name="po3" value="3"></td>
+            <td><input type="radio" name="po3" value="2"></td>
+            <td><input type="radio" name="po3" value="1"></td>
+        </tr>
+        <tr>
+            <td>PO 4: Investigate complex problems</td>
+            <td><input type="radio" name="po4" value="3"></td>
+            <td><input type="radio" name="po4" value="2"></td>
+            <td><input type="radio" name="po4" value="1"></td>
+        </tr>
+        <tr>
+            <td>PO 5: Modern tool usage</td>
+            <td><input type="radio" name="po5" value="3"></td>
+            <td><input type="radio" name="po5" value="2"></td>
+        </table>
+
+            
+<h2><b></b>E. Any other Suggestions:</h2>
+
+
+
+<p style="text-align: right;">Department of Computer Science and Engineering</p>
+
+</body>
+</html>
